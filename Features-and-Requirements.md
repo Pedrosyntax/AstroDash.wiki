@@ -8,7 +8,7 @@ Features:
 
 Requirements:
 * Game runs smoothly without crashes
-* Functional speed boost and sprite change ggdhdj
+* Functional speed boost and sprite change 
 
 * Score display, fuel warnings
 * At least one unique mechanic
