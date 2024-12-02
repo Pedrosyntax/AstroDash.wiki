@@ -1,0 +1,1 @@
+AstroDash is a space-themed game where you take control of a spaceship, dodging obstacles and collecting fuel to keep flying. The goal is to survive as long as possible while avoiding crashing into asteroids or running out of fuel. You can grab power-ups like speed boosts to make things more exciting. (All about quick reflexes and staying focused)
