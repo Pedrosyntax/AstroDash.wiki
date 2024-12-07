@@ -1,4 +1,4 @@
-1- Setting up the game window and the initial loop to ensure the game keeps running until the user closes the game
+1- Setting up the game window, initial loop to ensure the game keeps running until the user closes the game and libraries to make sure the game can use features like graphics(pygame), random object placement (random), time management (time), and system control (sys). This will help the game run smoothly.
 ![image](https://github.com/user-attachments/assets/912a0e43-2eaa-4ddc-9d6a-3acf2dffddcf)
 
 
