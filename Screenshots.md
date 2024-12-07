@@ -1,9 +1,9 @@
 1- Setting up the game window and the initial loop to ensure the game keeps running until the user closes the game
-![image](https://github.com/user-attachments/assets/d6999137-79e7-43e7-ab05-b70b5711613f)
+![image](https://github.com/user-attachments/assets/912a0e43-2eaa-4ddc-9d6a-3acf2dffddcf)
 
 
 2- Adding the spaceship to the game and resizing the ship image
-![image](https://github.com/user-attachments/assets/4bf04255-1468-425e-bee0-30601088d8da)
+![image](https://github.com/user-attachments/assets/86f7bae4-c4cd-4a1e-926b-c00aa7f2989b)
 
 
 
