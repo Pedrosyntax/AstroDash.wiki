@@ -1,4 +1,4 @@
-1- Setting up the game window
+1- Setting up the game window and the initial loop to ensure the game keeps running until the user closes the game
 ![image](https://github.com/user-attachments/assets/d6999137-79e7-43e7-ab05-b70b5711613f)
 
 
