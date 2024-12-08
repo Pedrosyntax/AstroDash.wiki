@@ -1,5 +1,5 @@
 1- Setting up the game window, initial loop to ensure the game keeps running until the user closes the game and libraries to make sure the game can use features like graphics(pygame), random object placement (random), time management (time), and system control (sys). This will help the game run smoothly.
-![image](https://github.com/user-attachments/assets/c6daab86-85a8-4961-b231-b74f57a6a9f7)
+![image](https://github.com/user-attachments/assets/6635183d-db24-4a44-9896-d5ecf7925d8f)
 
 
 2- Adding the spaceship to the game and resizing the ship image
