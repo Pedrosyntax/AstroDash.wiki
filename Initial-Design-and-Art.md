@@ -6,10 +6,10 @@ UML:
 Sprite
 
 1.background designs 
-
-
-
 ![space](https://github.com/user-attachments/assets/1439cbb7-65d0-41bc-aed2-6fd9fa3728ef)
+
+![space2](https://github.com/user-attachments/assets/3d025a26-1d96-430d-982f-a4c3ed145d6a)
+
 
 2.rocket designs 
 
