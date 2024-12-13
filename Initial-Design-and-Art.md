@@ -20,11 +20,8 @@ om/user-attachments/assets/02ebd61c-5881-4e92-b775-b0eddda9e86f)
 ![pngimg com - asteroid_PNG5 (1)](https://github.com/user-attachments/assets/82a6634a-cc10-4fee-b842-26b3ee46f905)
 
 4.fuel 
-
 ![fuel-7891728_1280](https://github.com/user-attachments/assets/e8568803-602c-4d45-b997-634f1cd3121c)
-
 ![fs](https://github.com/user-attachments/assets/3f6f1e16-f95b-4dee-b742-42f29f88350c)
-
 ![fs (1)](https://github.com/user-attachments/assets/6ef4efd9-f640-40c7-9b41-f5e13be0c52e)
 r-attachments/assets/50f1ec63-a6fe-492c-af1d-1e00f982de96)
 
