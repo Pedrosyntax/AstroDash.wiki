@@ -14,7 +14,7 @@
 - positioning UI elements like fuel levels, was tricker than we thought, and debugging keypresses for the boost featured added extra 
 - There was an issue with image load paths, as the game couldn't find images even though the paths were correct.
 
-Future Improvements notes
+**Future Improvements notes**
 - Add a crash animation to make collisions feel more visually engaging
 - Fix image load path errors to ensure all assets are found correctly during runtime.
 - Add more power ups and obstacles to increase difficulty
