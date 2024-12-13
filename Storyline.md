@@ -1,7 +1,2 @@
-You're a lone pilot lost in deep space, your goal is to navigate your spaceship through aesteroid fields while collecting fuel tanks to keep your ship running.
-
-Main Character:
-The pilot
-
-Challenges:
-Asteroids as obstacles, fuel tanks as collectibles and limited fuel as the survival mechanism
+You're a pilot lost in deep space, steering your spaceship through dangerous asteroid fields. Your fuel is running low, and survival depends on your quick thinking and sharp reflexes. Dodge asteroids, grab fuel tanks, and stay in the game. Every move counts can you make it, or will space win?
+With your fuel almost gone, the pressure is on. Searching the dark void, You spot it—a fuel tank floating in the distance, getting to it won’t be easy, but it’s your only chance. In the face of danger, you push forward determined to make it.
