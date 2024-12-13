@@ -1,5 +1,6 @@
 **Completed Features:**
 - The fuel system worked really well, a nice element to the game where players need to balance collecting fuel and avoiding obstacles.
+- Add game features were successfully added, including spaceship, asteroids, fuel system and boost mechanism.
 
 **Partially completed or missing features:**
 - I tried to implement a scrolling background with two looping images to make it look like the spaceship was flying upward through the sky but I couldn't get it to work, so I used a single background image instead
