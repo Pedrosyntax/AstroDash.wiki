@@ -13,7 +13,6 @@ Space, Obstacles collectables etc.
 ![pship2](https://github.com/user-attachments/assets/83cd9ad7-1583-4cef-931a-aa9ccd0e8d43)
 ![New Piskel (1)](https://github.com/user-attachments/assets/dfeff519-2469-4426-bde5-ce054ead1e84)
 ![New Piskel](https://github.com/user-attachments/assets/4c6d9f56-731f-4803-9252-569e54474de9)
-om/user-attachments/assets/02ebd61c-5881-4e92-b775-b0eddda9e86f)
 
 3.asteroids design
 ![pngimg com - asteroid_PNG17 (1) (1)](https://github.com/user-attachments/assets/29a49cf6-81ca-44de-8151-3fd2b2162d0d)
@@ -23,10 +22,9 @@ om/user-attachments/assets/02ebd61c-5881-4e92-b775-b0eddda9e86f)
 ![fuel-7891728_1280](https://github.com/user-attachments/assets/e8568803-602c-4d45-b997-634f1cd3121c)
 ![fs](https://github.com/user-attachments/assets/3f6f1e16-f95b-4dee-b742-42f29f88350c)
 ![fs (1)](https://github.com/user-attachments/assets/6ef4efd9-f640-40c7-9b41-f5e13be0c52e)
-r-attachments/assets/50f1ec63-a6fe-492c-af1d-1e00f982de96)
+
 
 5.Nitro design 
-
 ![nitro](https://github.com/user-attachments/assets/afe513bf-140f-4628-b8aa-6a56f70dbf0d)
 
 
