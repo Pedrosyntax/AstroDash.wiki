@@ -12,10 +12,9 @@ Sprite
 
 
 2.rocket designs 
+![pship](https://github.com/user-attachments/assets/530397dc-5b30-412d-afe0-307b996805b8)
+![pship2](https://github.com/user-attachments/assets/83cd9ad7-1583-4cef-931a-aa9ccd0e8d43)
 
-![272-2724962_spaceship-free-download-spaceship-png-with-transparent-background (1) (1)](https://github.com/user-attachments/assets/94a19596-46d5-4901-bc8e-991e98f0c079)
-
-![ship](https://github.com/user-attachments/assets/81eb4c56-43b7-4660-ac5c-d6a5b5af80ed)
 
 ![New Piskel (1)](https://github.com/user-attachments/assets/dfeff519-2469-4426-bde5-ce054ead1e84)
 
