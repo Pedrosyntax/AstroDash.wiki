@@ -1,10 +1,6 @@
 Level Design:
 Space, Obstacles collectables etc. 
 
-UML:
-
-Sprite
-
 1.background designs 
 ![space](https://github.com/user-attachments/assets/1439cbb7-65d0-41bc-aed2-6fd9fa3728ef)
 
@@ -20,9 +16,7 @@ Sprite
 om/user-attachments/assets/02ebd61c-5881-4e92-b775-b0eddda9e86f)
 
 3.asteroids design
-
 ![pngimg com - asteroid_PNG17 (1) (1)](https://github.com/user-attachments/assets/29a49cf6-81ca-44de-8151-3fd2b2162d0d)
-
 ![pngimg com - asteroid_PNG5 (1)](https://github.com/user-attachments/assets/82a6634a-cc10-4fee-b842-26b3ee46f905)
 
 4.fuel 
