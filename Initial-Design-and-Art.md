@@ -7,7 +7,7 @@ Sprite
 
 1.background designs 
 
-![background](https://github.com/user-attachments/assets/dc1d840a-3082-454c-b196-0e6e3dcf1052)
+
 
 ![space](https://github.com/user-attachments/assets/1439cbb7-65d0-41bc-aed2-6fd9fa3728ef)
 
