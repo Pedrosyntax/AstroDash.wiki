@@ -1,2 +1,2 @@
 You're a pilot lost in deep space, steering your spaceship through dangerous asteroid fields. Your fuel is running low, and survival depends on your quick thinking and sharp reflexes. Dodge asteroids, grab fuel tanks, and stay in the game. Every move counts can you make it, or will space win?
-With your fuel almost gone, the pressure is on. Searching the dark void, You spot it—a fuel tank floating in the distance, getting to it won’t be easy, but it’s your only chance. In the face of danger, you push forward determined to make it.
+With your fuel almost gone the pressure is on, searching the dark void, you spot it a fuel tank floating in the distance, getting to it won’t be easy, but it’s your only chance, you push forward determined to make it.
